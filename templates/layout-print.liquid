@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Invoice {{ invoice.number }}</title>
+  </head>
+  <body class="print-only">
+    <h1>Invoice {{ invoice.number }}</h1>
+    {{ content_for_layout }}
+    <p>Printed copy for our records.</p>
+  </body>
+</html>
